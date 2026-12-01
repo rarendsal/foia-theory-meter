@@ -585,6 +585,29 @@
    "query_aliases": [
     "second coming"
    ]
+  },
+  "montauk_project": {
+   "name": "Montauk Project",
+   "desc": "Time travel and antimatter research",
+   "aliases": [
+    "Montauk Project"
+   ],
+   "see_also": [],
+   "query_aliases": [
+    "Montauk"
+   ]
+  },
+  "project_looking_glass": {
+   "name": "Project Looking Glass",
+   "desc": "Time travel research and experiments.",
+   "aliases": [
+    "LOOKINGGLASS"
+   ],
+   "see_also": [],
+   "query_aliases": [
+    "time travel",
+    "Q"
+   ]
   }
  }
 }
