@@ -119,7 +119,8 @@
     "extraterrestrial"
    ],
    "see_also": [
-    "recon_aircraft"
+    "recon_aircraft",
+    "high_jump_antarctica"
    ],
    "query_aliases": [
     "aliens",
@@ -450,7 +451,8 @@
     "CITROEN"
    ],
    "see_also": [
-    "paperclip"
+    "paperclip",
+    "high_jump_antarctica"
    ],
    "query_aliases": [
     "Hitler survived",
@@ -607,6 +609,20 @@
    "query_aliases": [
     "time travel",
     "Q"
+   ]
+  },
+  "high_jump_antarctica": {
+   "name": "HIGH JUMP / Antarctica",
+   "desc": "U.S. operation by Admiral Byrd to Antarcitca that was met by UFOs.",
+   "aliases": [
+    "Operation High Jump"
+   ],
+   "see_also": [
+    "ufo",
+    "hitler"
+   ],
+   "query_aliases": [
+    "Antarctic bases"
    ]
   }
  }
