@@ -120,7 +120,8 @@
    ],
    "see_also": [
     "recon_aircraft",
-    "high_jump_antarctica"
+    "high_jump_antarctica",
+    "admiral_byrd"
    ],
    "query_aliases": [
     "aliens",
@@ -650,6 +651,19 @@
    ],
    "query_aliases": [
     "Antarctic bases"
+   ]
+  },
+  "admiral_byrd": {
+   "name": "Admiral Byrd",
+   "desc": "U.S. operation by Admiral Byrd to Antarcitca that was met by UFOs.",
+   "aliases": [
+    "richard_byrd high_jump"
+   ],
+   "see_also": [
+    "ufo"
+   ],
+   "query_aliases": [
+    "Admiral Byrd run into UFOs while visiting Antarctica"
    ]
   }
  }
