@@ -225,7 +225,8 @@
     "mkultra subproject"
    ],
    "see_also": [
-    "stargate"
+    "stargate",
+    "operation_often"
    ],
    "query_aliases": [
     "mind control",
@@ -664,6 +665,23 @@
    ],
    "query_aliases": [
     "Admiral Byrd run into UFOs while visiting Antarctica"
+   ]
+  },
+  "operation_often": {
+   "name": "OPERATION OFTEN",
+   "desc": "Did the CIA work with priests or witches?",
+   "aliases": [
+    "operation_often"
+   ],
+   "see_also": [
+    "mkultra"
+   ],
+   "query_aliases": [
+    "Witches",
+    "demons",
+    "exorcisms",
+    "black magic",
+    "priests & the CIA"
    ]
   }
  }
