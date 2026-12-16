@@ -683,6 +683,17 @@
     "black magic",
     "priests & the CIA"
    ]
+  },
+  "skinwalkers": {
+   "name": "Skinwalkers",
+   "desc": "Has the government searched for skinwalkers and werewolves?",
+   "aliases": [
+    "Skinwalkers",
+    "Werewolves",
+    "cryptids",
+    "animals"
+   ],
+   "see_also": []
   }
  }
 }
